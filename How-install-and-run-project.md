@@ -4,6 +4,11 @@ The project use packages: AdminLTE3, Laravel UI, spatie/laravel-activitylog and 
 
 Is necessary has installed the Composer, Node, PHP 7.X+, Mysql Server.
 
+Links: https://getcomposer.org/
+https://www.mysql.com/
+https://nodejs.org/en/
+https://www.php.net/
+
 To run the project, do:
 
 1) First, clone the repository.
