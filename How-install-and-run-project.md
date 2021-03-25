@@ -8,6 +8,7 @@ Links: https://getcomposer.org/
 https://www.mysql.com/
 https://nodejs.org/en/
 https://www.php.net/
+https://laravel.com/
 
 To run the project, do:
 
